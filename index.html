@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Te amo preciosa</title>
+  <style>
+    body {
+      background-color: #ffeef5;
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      overflow: hidden;
+    }
+    .card, .cat-card {
+      width: 360px;
+      background: white;
+      border: 3px solid #fdb5c3;
+      border-radius: 20px;
+      padding: 20px;
+      box-shadow: 0 4px 12px rgba(255, 192, 203, 0.4);
+      text-align: center;
+      position: absolute;
+      opacity: 0;
+      transform: scale(0.95);
+      transition: opacity 0.4s ease, transform 0.4s ease;
+    }
+    .visible {
+      opacity: 1;
+      transform: scale(1);
+      z-index: 2;
+    }
+    .header-bar {
+      width: 100%;
+      height: 28px;
+      background: #ffd5e5;
+      border-radius: 10px;
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      padding: 0 10px;
+      margin-bottom: 10px;
+      box-sizing: border-box;
+    }
+    .header-bar span {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background-color: #000;
+      margin-right: 6px;
+    }
+    h2 {
+      color: #e25587;
+      font-size: 18px;
+      margin-top: 10px;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 10px; /* MODIFICADO: Tamaño de la fuente reducido a 10px */
+      color: #333;
+      line-height: 1.6;
+      margin-top: 10px;
+    }
+    .highlight {
+      color: #e25587;
+      font-weight: 600;
+    }
+    .ok-button, .buttons button {
+      margin-top: 15px;
+      padding: 6px 20px;
+      background-color: #fdf1f6;
+      border: 2px solid #d48ba5;
+      border-radius: 10px;
+      font-weight: bold;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .buttons {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 15px;
+    }
+    img {
+      width: 100px;
+      margin: 15px 0;
+    }
+    .footer {
+      font-size: 12px;
+      margin-top: 15px;
+      color: #c68ea4;
+    }
+    .heart-line {
+      font-size: 12px;
+      color: #fdb5c3;
+      margin: 15px 0;
+    }
+    #reminderCard h2,
+    #reminderCard p {
+      text-align: left;
+    }
+  </style>
+</head>
+<body>
+  <div class="cat-card visible" id="catCard">
+    <div class="header-bar">
+      <span></span><span></span><span></span>
+    </div>
+    <h2>HOLA AMORCITO</h2>
+ <img src="https://acortar.link/Vyc3PX" alt="Cute Cat">
+    <p>¿Quieres <span class="highlight">seguir</span> siendo mi futura esposa?</p>
+    <button class="ok-button" onclick="showReminder()">Si</button>
+  </div>
+  <div class="card" id="reminderCard">
+    <div class="header-bar">
+      <span></span><span></span><span></span>
+    </div>
+    <h2>Te amo mucho</h2>
+    <p>
+      Dicen que es bueno preguntarlo cada cierto tiempo y pues creo que este es el momento,
+      a punto de cumplir 5 meses juntos, en tan solo 10 dias, quiero que sepas que yo te amo 
+      muchisimo amor, no podria decirte que te amo como el primer dia porque estaria mintiendote, 
+      porque te amo aun mas que la primera vez que nos dijimos "te amo", porque me encantas muchisimo
+      mas que esa primera vez que vi una historia o foto tuya, porque me emociono aun mas cada que escucho
+      una notificacion tuya, porque anhelo el casarme contigo y cumplir todas esas cosa sobre las que hemos
+      hablado, mi amor por ti crecio y continua creciendo diariamente, te amo como no tienes idea mi Daf y
+      de verdad que eres el amor de mi vida, te elegire en todo momento, y no por costumbre, te elijo y te elegire a diario
+      porque de verdad que eres la mujer para mi vida, el amor de mi eternidad, le mujer a la que mis ojitos 
+      miraran toda la vida con amor, anhelo con darte todo y si me lo permites, continuar dandote una relacion
+      muy bonita como la que hemos formado juntos hasta ahora.
+    </p>
+    <p>
+      Me encantas mi amor, tus carita, tus ojos, tus labios, tu sonrisa, tu voz, tu cuerpo completo, tus manos, 
+      tu forma de amar, se que ultimamente asi complicado en ese aspecto por todas las presiones que has tenido 
+      ultimamente, que no has podido decirme que me amas en todo momento como lo soliamos hacer, pero se que a pesar de todo
+      como me lo dijiste una de las veces que lo hablamos, siempre tengo en claro que aunque no me lo digas, tu me amas y que
+      asi como yo lo deseo, de la misma manera quieres pasar el resto de la vida a mi lado, me encantas en todos los aspectos,
+      me fascinas amor, tenemos una conexion increible y pues ya hemos confirmado que 
+      esa conexion la tenemos para todo jajaja, te amo demasiado mi vida hermosa, de verdad, jamas lo olvides, aunque dudo que lo
+      porque me encargare de que cada dia sepas lo muchisimo que te amo, lo mucho que pienso en ti y lo mucho que deseo que siempre 
+      seas tu amorcito mio.
+    </p>
+      Con todo mi amor, tu esposo.
+    </p>
+    <div class="heart-line">❤</div>
+    <div class="buttons">
+      <button onclick="showCat()">Regresar</button>
+    </div>
+    
+  </div>
+  <script>
+    function showReminder() {
+      document.getElementById("catCard").classList.remove("visible");
+      document.getElementById("reminderCard").classList.add("visible");
+    }
+    function showCat() {
+      document.getElementById("reminderCard").classList.remove("visible");
+      document.getElementById("catCard").classList.add("visible");
+    }
+  </script>
+</body>
+</html>
